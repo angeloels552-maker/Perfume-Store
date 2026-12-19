@@ -3,10 +3,10 @@
    ============================================================ */
 
 const CONFIG = {
-  brandName: "[Your brand]",
+  brandName: "Zabeth's Scents",
   // Your friend's WhatsApp number: country code + number, digits only.
   // Namibia example: "264811234567" (no +, no spaces, no leading 0).
-  whatsappNumber: "",
+  whatsappNumber: "264813461784",
   currency: "N$",
 };
 
