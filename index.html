@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfume store</title>
+<meta name="description" content="Browse perfumes, body mists and oils, then order directly on WhatsApp. Prices in N$.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" id="brand-name">[Your brand]</a>
+    <a class="header-link" href="#shop">Shop</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Perfumes, body mists and oils</p>
+      <h1>Find the scent that stays with you.</h1>
+      <p class="hero-text">Pick your favourites, then send your order to us on WhatsApp. We confirm stock, delivery and payment with you there.</p>
+      <a class="btn btn-light" href="#shop">Shop scents</a>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="wrap">
+      <h2>Shop scents</h2>
+
+      <div class="filters" role="group" aria-label="Filter by category">
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="him" aria-pressed="false">For Him</button>
+        <button type="button" class="filter" data-filter="her" aria-pressed="false">For Her</button>
+        <button type="button" class="filter" data-filter="unisex" aria-pressed="false">Unisex</button>
+        <button type="button" class="filter" data-filter="mists" aria-pressed="false">Body Mists &amp; Oils</button>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+
+      <div class="grid" id="grid"></div>
+
+      <noscript>
+        <p class="notice">This shop needs JavaScript to show products. Please turn it on, or message us on WhatsApp to order.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li><strong>Choose a perfume and size.</strong> The price updates when you change the size.</li>
+        <li><strong>Tap Order on WhatsApp.</strong> A message with your perfume and price is ready to send.</li>
+        <li><strong>We confirm with you.</strong> We reply with stock, delivery and how to pay. [Add your delivery and payment details]</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand" id="footer-brand">[Your brand]</span>
+    <a class="footer-wa" id="footer-wa" href="https://wa.me/">WhatsApp</a>
+    <span>[Opening hours or location]</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
